@@ -1,0 +1,73 @@
+request_id,reasons
+PR-00012,missing amount
+PR-00104,missing amount
+PR-00171,missing amount
+PR-00768,missing amount
+PR-01050,missing amount
+PR-01887,missing amount
+PR-01974,missing amount
+PR-02131,missing amount
+PR-02554,missing amount
+PR-02754,missing amount
+PR-03128,missing amount
+PR-03220,missing amount
+PR-03387,missing amount
+PR-03439,missing amount
+PR-03626,missing amount
+PR-03813,missing amount
+PR-03830,missing amount
+PR-04025,missing amount
+PR-04398,missing amount
+PR-04471,missing amount
+PR-04864,missing amount
+PR-04878,missing amount
+PR-05044,missing amount
+PR-05440,missing amount
+PR-05498,missing amount
+PR-05538,missing amount
+PR-05571,missing amount
+PR-05630,missing amount
+PR-05768,missing amount
+PR-05862,missing amount
+PR-00036,non-positive amount
+PR-01321,non-positive amount
+PR-01337,non-positive amount
+PR-01453,non-positive amount
+PR-02205,non-positive amount
+PR-04027,non-positive amount
+PR-04056,non-positive amount
+PR-04170,non-positive amount
+PR-04395,non-positive amount
+PR-04661,non-positive amount
+PR-04748,non-positive amount
+PR-04778,non-positive amount
+PR-00075,step decided before assigned
+PR-00108,step decided before assigned
+PR-00203,step decided before assigned
+PR-00599,step decided before assigned
+PR-00715,step decided before assigned
+PR-00812,step decided before assigned
+PR-00876,step decided before assigned
+PR-01188,step decided before assigned
+PR-01441,step decided before assigned
+PR-01515,step decided before assigned
+PR-01623,step decided before assigned
+PR-01721,step decided before assigned
+PR-02024,step decided before assigned
+PR-02123,step decided before assigned
+PR-02247,step decided before assigned
+PR-02278,step decided before assigned
+PR-02376,step decided before assigned
+PR-02708,step decided before assigned
+PR-02905,step decided before assigned
+PR-03224,step decided before assigned
+PR-03259,step decided before assigned
+PR-03574,step decided before assigned
+PR-03794,step decided before assigned
+PR-03832,step decided before assigned
+PR-04104,step decided before assigned
+PR-04564,step decided before assigned
+PR-05060,step decided before assigned
+PR-05141,step decided before assigned
+PR-05152,step decided before assigned
+PR-05912,step decided before assigned

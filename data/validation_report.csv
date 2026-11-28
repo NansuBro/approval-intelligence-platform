@@ -1,0 +1,10 @@
+,before_cleaning,after_cleaning
+duplicate request_id rows,30,0
+missing amount,30,0
+non-positive amount,13,0
+invalid final_status,0,0
+completed before submitted,0,0
+non-canonical department text,121,0
+step decided before assigned,30,0
+invalid step decision,0,0
+steps with unknown request_id,0,0

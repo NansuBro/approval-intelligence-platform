@@ -40,6 +40,7 @@ def run_checks(req, stp):
         "step decided before assigned": int((stp["decision_at"] < stp["assigned_at"]).sum()),
         "invalid step decision": int((~stp["decision"].isin(VALID_DECISIONS)).sum()),
         "steps with unknown request_id": int((~stp["request_id"].isin(req["request_id"])).sum()),
+        "amount above 2,000,000": int((req["amount"] > 2_000_000).sum()),
     }
 
 

@@ -11,6 +11,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from doa_policy import DOA_LIMITS, required_level
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = ROOT / "data" / "raw"
@@ -23,7 +24,7 @@ START, END = "2025-11-01", "2026-10-31"
 
 # Delegation of Authority: (level, maximum amount that level can approve), in USD.
 # A request needs EVERY level from 1 up to the required level, in order.
-DOA_LIMITS = [(1, 5_000), (2, 25_000), (3, 100_000), (4, 500_000), (5, float("inf"))]
+
 MEDIAN_WAIT_HOURS = {1: 6, 2: 12, 3: 24, 4: 30, 5: 36}
 REJECT_PROB = {1: 0.03, 2: 0.03, 3: 0.03, 4: 0.06, 5: 0.06}
 SKIP_PROB = 0.04
@@ -51,11 +52,6 @@ REQUESTERS = {f"EMP-{i:03d}": DEPARTMENTS[i % len(DEPARTMENTS)] for i in range(1
 request_rows, step_rows, truth_rows = [], [], []
 
 
-def required_level(amount):
-    """Which DoA level is needed for this amount."""
-    for level, limit in DOA_LIMITS:
-        if amount <= limit:
-            return level
 
 
 def approver_pool(dept, level):

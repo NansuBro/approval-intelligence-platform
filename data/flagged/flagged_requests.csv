@@ -1,0 +1,111 @@
+request_id,anomaly_type,detail,requester_id,department,vendor,amount,submitted_at
+PR-00600,split_purchase,"near 5000 threshold, 4 linked requests",EMP-023,Finance,Vendor 024,4757.97,2025-12-06 00:08:00
+PR-00601,split_purchase,"near 5000 threshold, 4 linked requests",EMP-023,Finance,Vendor 024,4801.67,2025-12-06 18:41:00
+PR-00602,split_purchase,"near 5000 threshold, 4 linked requests",EMP-023,Finance,Vendor 024,4857.17,2025-12-07 05:52:00
+PR-00603,split_purchase,"near 5000 threshold, 4 linked requests",EMP-023,Finance,Vendor 024,4884.24,2025-12-07 18:53:00
+PR-05000,split_purchase,"near 5000 threshold, 2 linked requests",EMP-049,Operations,Vendor 038,4637.61,2026-08-22 02:12:00
+PR-05001,split_purchase,"near 5000 threshold, 2 linked requests",EMP-049,Operations,Vendor 038,4589.89,2026-08-22 22:29:00
+PR-04910,split_purchase,"near 5000 threshold, 3 linked requests",EMP-086,Finance,Vendor 004,4794.0,2026-08-18 08:01:00
+PR-04946,split_purchase,"near 5000 threshold, 3 linked requests",EMP-086,Finance,Vendor 004,4596.49,2026-08-19 12:42:00
+PR-04953,split_purchase,"near 5000 threshold, 3 linked requests",EMP-086,Finance,Vendor 004,4787.72,2026-08-19 21:14:00
+PR-03218,split_purchase,"near 5000 threshold, 3 linked requests",EMP-086,Finance,Vendor 017,4749.81,2026-05-07 23:49:00
+PR-03219,split_purchase,"near 5000 threshold, 3 linked requests",EMP-086,Finance,Vendor 017,4809.63,2026-05-08 01:55:00
+PR-03243,split_purchase,"near 5000 threshold, 3 linked requests",EMP-086,Finance,Vendor 017,4830.15,2026-05-10 09:25:00
+PR-05213,split_purchase,"near 5000 threshold, 4 linked requests",EMP-086,Finance,Vendor 027,4936.82,2026-09-03 14:08:00
+PR-05250,split_purchase,"near 5000 threshold, 4 linked requests",EMP-086,Finance,Vendor 027,4687.82,2026-09-04 17:41:00
+PR-05251,split_purchase,"near 5000 threshold, 4 linked requests",EMP-086,Finance,Vendor 027,4910.5,2026-09-05 00:59:00
+PR-05252,split_purchase,"near 5000 threshold, 4 linked requests",EMP-086,Finance,Vendor 027,4599.51,2026-09-05 02:48:00
+PR-01496,split_purchase,"near 5000 threshold, 3 linked requests",EMP-086,Finance,Vendor 036,4809.39,2026-01-28 07:46:00
+PR-01499,split_purchase,"near 5000 threshold, 3 linked requests",EMP-086,Finance,Vendor 036,4889.73,2026-01-28 09:33:00
+PR-01527,split_purchase,"near 5000 threshold, 3 linked requests",EMP-086,Finance,Vendor 036,4796.09,2026-01-29 09:35:00
+PR-05358,split_purchase,"near 5000 threshold, 2 linked requests",EMP-089,Logistics,Vendor 001,4641.99,2026-09-11 15:31:00
+PR-05364,split_purchase,"near 5000 threshold, 2 linked requests",EMP-089,Logistics,Vendor 001,4546.13,2026-09-11 20:51:00
+PR-02248,split_purchase,"near 5000 threshold, 4 linked requests",EMP-089,Logistics,Vendor 002,4938.15,2026-03-13 15:39:00
+PR-02254,split_purchase,"near 5000 threshold, 4 linked requests",EMP-089,Logistics,Vendor 002,4904.89,2026-03-15 04:48:00
+PR-02255,split_purchase,"near 5000 threshold, 4 linked requests",EMP-089,Logistics,Vendor 002,4744.65,2026-03-15 08:19:00
+PR-02256,split_purchase,"near 5000 threshold, 4 linked requests",EMP-089,Logistics,Vendor 002,4551.32,2026-03-15 09:45:00
+PR-01934,split_purchase,"near 25000 threshold, 3 linked requests",EMP-010,HR,Vendor 024,24255.97,2026-02-23 14:23:00
+PR-01967,split_purchase,"near 25000 threshold, 3 linked requests",EMP-010,HR,Vendor 024,23434.56,2026-02-25 12:47:00
+PR-01982,split_purchase,"near 25000 threshold, 3 linked requests",EMP-010,HR,Vendor 024,23275.79,2026-02-25 21:15:00
+PR-03676,split_purchase,"near 25000 threshold, 2 linked requests",EMP-010,HR,Vendor 035,24036.37,2026-06-04 14:35:00
+PR-03708,split_purchase,"near 25000 threshold, 2 linked requests",EMP-010,HR,Vendor 035,24059.82,2026-06-06 00:59:00
+PR-05886,split_purchase,"near 25000 threshold, 2 linked requests",EMP-023,Finance,Vendor 002,23729.97,2026-10-13 01:05:00
+PR-05907,split_purchase,"near 25000 threshold, 2 linked requests",EMP-023,Finance,Vendor 002,23036.82,2026-10-14 10:42:00
+PR-04832,split_purchase,"near 25000 threshold, 4 linked requests",EMP-049,Operations,Vendor 005,23102.6,2026-08-13 03:58:00
+PR-04856,split_purchase,"near 25000 threshold, 4 linked requests",EMP-049,Operations,Vendor 005,23581.79,2026-08-14 03:49:00
+PR-04868,split_purchase,"near 25000 threshold, 4 linked requests",EMP-049,Operations,Vendor 005,23198.14,2026-08-14 11:37:00
+PR-04887,split_purchase,"near 25000 threshold, 4 linked requests",EMP-049,Operations,Vendor 005,22695.96,2026-08-14 15:18:00
+PR-02211,split_purchase,"near 25000 threshold, 2 linked requests",EMP-049,Operations,Vendor 017,23655.49,2026-03-12 09:37:00
+PR-02212,split_purchase,"near 25000 threshold, 2 linked requests",EMP-049,Operations,Vendor 017,24266.3,2026-03-12 09:47:00
+PR-04521,split_purchase,"near 25000 threshold, 2 linked requests",EMP-075,Logistics,Vendor 018,24516.85,2026-07-24 15:37:00
+PR-04528,split_purchase,"near 25000 threshold, 2 linked requests",EMP-075,Logistics,Vendor 018,22826.04,2026-07-24 23:34:00
+PR-02946,split_purchase,"near 25000 threshold, 4 linked requests",EMP-086,Finance,Vendor 030,23225.52,2026-04-22 14:43:00
+PR-02951,split_purchase,"near 25000 threshold, 4 linked requests",EMP-086,Finance,Vendor 030,23625.58,2026-04-22 17:34:00
+PR-02979,split_purchase,"near 25000 threshold, 4 linked requests",EMP-086,Finance,Vendor 030,24200.8,2026-04-24 08:57:00
+PR-02999,split_purchase,"near 25000 threshold, 4 linked requests",EMP-086,Finance,Vendor 030,23086.05,2026-04-24 22:26:00
+PR-01920,split_purchase,"near 100000 threshold, 4 linked requests",EMP-010,HR,Vendor 015,97407.85,2026-02-21 05:40:00
+PR-01921,split_purchase,"near 100000 threshold, 4 linked requests",EMP-010,HR,Vendor 015,94025.47,2026-02-22 23:15:00
+PR-01922,split_purchase,"near 100000 threshold, 4 linked requests",EMP-010,HR,Vendor 015,95969.64,2026-02-23 05:18:00
+PR-01923,split_purchase,"near 100000 threshold, 4 linked requests",EMP-010,HR,Vendor 015,92668.65,2026-02-23 08:39:00
+PR-00331,split_purchase,"near 100000 threshold, 3 linked requests",EMP-023,Finance,Vendor 011,90144.97,2025-11-21 08:21:00
+PR-00347,split_purchase,"near 100000 threshold, 3 linked requests",EMP-023,Finance,Vendor 011,96062.36,2025-11-22 22:09:00
+PR-00348,split_purchase,"near 100000 threshold, 3 linked requests",EMP-023,Finance,Vendor 011,98989.52,2025-11-22 22:53:00
+PR-02303,split_purchase,"near 100000 threshold, 2 linked requests",EMP-023,Finance,Vendor 012,97630.44,2026-03-17 21:40:00
+PR-02344,split_purchase,"near 100000 threshold, 2 linked requests",EMP-023,Finance,Vendor 012,97335.96,2026-03-19 23:22:00
+PR-03339,split_purchase,"near 100000 threshold, 4 linked requests",EMP-023,Finance,Vendor 035,95905.82,2026-05-15 07:16:00
+PR-03361,split_purchase,"near 100000 threshold, 4 linked requests",EMP-023,Finance,Vendor 035,96613.46,2026-05-15 17:42:00
+PR-03365,split_purchase,"near 100000 threshold, 4 linked requests",EMP-023,Finance,Vendor 035,95469.45,2026-05-17 03:10:00
+PR-03366,split_purchase,"near 100000 threshold, 4 linked requests",EMP-023,Finance,Vendor 035,93588.45,2026-05-17 09:08:00
+PR-01161,split_purchase,"near 100000 threshold, 2 linked requests",EMP-049,Operations,Vendor 035,94647.2,2026-01-08 00:15:00
+PR-01162,split_purchase,"near 100000 threshold, 2 linked requests",EMP-049,Operations,Vendor 035,96355.2,2026-01-08 02:30:00
+PR-03108,split_purchase,"near 100000 threshold, 3 linked requests",EMP-075,Logistics,Vendor 015,97148.12,2026-05-02 15:54:00
+PR-03109,split_purchase,"near 100000 threshold, 3 linked requests",EMP-075,Logistics,Vendor 015,97408.62,2026-05-04 03:50:00
+PR-03115,split_purchase,"near 100000 threshold, 3 linked requests",EMP-075,Logistics,Vendor 015,96811.79,2026-05-04 09:59:00
+PR-03362,split_purchase,"near 100000 threshold, 3 linked requests",EMP-075,Logistics,Vendor 032,90465.01,2026-05-16 11:32:00
+PR-03363,split_purchase,"near 100000 threshold, 3 linked requests",EMP-075,Logistics,Vendor 032,95833.07,2026-05-16 14:24:00
+PR-03364,split_purchase,"near 100000 threshold, 3 linked requests",EMP-075,Logistics,Vendor 032,97172.49,2026-05-16 17:10:00
+PR-02556,split_purchase,"near 100000 threshold, 3 linked requests",EMP-075,Logistics,Vendor 035,94343.79,2026-04-01 02:12:00
+PR-02624,split_purchase,"near 100000 threshold, 3 linked requests",EMP-075,Logistics,Vendor 035,90565.79,2026-04-02 23:20:00
+PR-02625,split_purchase,"near 100000 threshold, 3 linked requests",EMP-075,Logistics,Vendor 035,93081.71,2026-04-03 07:46:00
+PR-02482,split_purchase,"near 100000 threshold, 4 linked requests",EMP-086,Finance,Vendor 040,96413.85,2026-03-27 18:31:00
+PR-02483,split_purchase,"near 100000 threshold, 4 linked requests",EMP-086,Finance,Vendor 040,91045.28,2026-03-28 05:32:00
+PR-02484,split_purchase,"near 100000 threshold, 4 linked requests",EMP-086,Finance,Vendor 040,98768.33,2026-03-28 16:40:00
+PR-02485,split_purchase,"near 100000 threshold, 4 linked requests",EMP-086,Finance,Vendor 040,98229.81,2026-03-30 00:36:00
+PR-06009,split_purchase,"near 100000 threshold, 2 linked requests",EMP-089,Logistics,Vendor 036,90357.99,2026-10-20 16:37:00
+PR-06023,split_purchase,"near 100000 threshold, 2 linked requests",EMP-089,Logistics,Vendor 036,90341.84,2026-10-21 15:45:00
+PR-00060,skipped_level,missing level(s) [3] before L4,EMP-015,IT,Vendor 027,121017.07,2025-11-05 12:33:00
+PR-00080,skipped_level,missing level(s) [2] before L3,EMP-033,Logistics,Vendor 017,50703.26,2025-11-06 09:48:00
+PR-00124,skipped_level,missing level(s) [2] before L3,EMP-047,Logistics,Vendor 014,26862.31,2025-11-10 11:03:00
+PR-00334,skipped_level,missing level(s) [2] before L4,EMP-058,Finance,Vendor 018,266337.05,2025-11-21 09:29:00
+PR-00514,skipped_level,missing level(s) [3] before L5,EMP-043,IT,Vendor 016,504058.13,2025-12-02 15:21:00
+PR-00680,skipped_level,missing level(s) [2] before L3,EMP-048,Manufacturing,Vendor 026,37264.82,2025-12-11 10:27:00
+PR-00749,skipped_level,missing level(s) [2] before L3,EMP-038,HR,Vendor 030,36973.08,2025-12-16 13:35:00
+PR-00857,skipped_level,missing level(s) [2] before L3,EMP-025,Marketing,Vendor 002,98029.27,2025-12-23 10:42:00
+PR-00903,skipped_level,missing level(s) [2] before L3,EMP-019,Logistics,Vendor 020,85219.02,2025-12-25 11:40:00
+PR-00915,skipped_level,missing level(s) [2] before L3,EMP-001,IT,Vendor 020,33758.34,2025-12-25 16:14:00
+PR-01834,skipped_level,missing level(s) [2] before L3,EMP-026,Logistics,Vendor 022,58504.62,2026-02-17 12:18:00
+PR-01883,skipped_level,missing level(s) [3] before L4,EMP-080,HR,Vendor 018,104282.76,2026-02-19 12:48:00
+PR-02556,skipped_level,missing level(s) [2] before L3,EMP-075,Logistics,Vendor 035,94343.79,2026-04-01 02:12:00
+PR-02583,skipped_level,missing level(s) [2] before L3,EMP-063,Operations,Vendor 034,27398.35,2026-04-02 08:00:00
+PR-02832,skipped_level,missing level(s) [2] before L3,EMP-084,Operations,Vendor 017,40634.05,2026-04-15 12:07:00
+PR-02841,skipped_level,missing level(s) [3] before L4,EMP-073,HR,Vendor 035,151640.07,2026-04-15 17:03:00
+PR-02929,skipped_level,missing level(s) [2] before L3,EMP-077,Operations,Vendor 013,27009.8,2026-04-21 15:40:00
+PR-03007,skipped_level,missing level(s) [2] before L3,EMP-079,Finance,Vendor 032,86786.5,2026-04-27 16:52:00
+PR-03108,skipped_level,missing level(s) [2] before L3,EMP-075,Logistics,Vendor 015,97148.12,2026-05-02 15:54:00
+PR-03433,skipped_level,missing level(s) [2] before L3,EMP-049,Operations,Vendor 030,39555.87,2026-05-20 17:19:00
+PR-03513,skipped_level,missing level(s) [2] before L3,EMP-047,Logistics,Vendor 027,28344.97,2026-05-26 12:31:00
+PR-03535,skipped_level,missing level(s) [2] before L3,EMP-017,HR,Vendor 033,54702.5,2026-05-27 12:44:00
+PR-03630,skipped_level,missing level(s) [2] before L3,EMP-013,Manufacturing,Vendor 022,63181.04,2026-06-02 17:25:00
+PR-04013,skipped_level,missing level(s) [2] before L3,EMP-045,HR,Vendor 026,28785.92,2026-06-25 09:50:00
+PR-04048,skipped_level,missing level(s) [2] before L3,EMP-063,Operations,Vendor 022,53342.5,2026-06-26 10:42:00
+PR-04285,skipped_level,missing level(s) [2] before L3,EMP-081,Marketing,Vendor 016,97258.44,2026-07-10 16:23:00
+PR-04624,skipped_level,missing level(s) [2] before L3,EMP-078,IT,Vendor 037,50817.16,2026-07-30 12:28:00
+PR-04755,skipped_level,missing level(s) [2] before L3,EMP-005,Logistics,Vendor 007,30892.99,2026-08-07 11:38:00
+PR-04850,skipped_level,missing level(s) [2] before L3,EMP-012,Logistics,Vendor 038,50678.87,2026-08-13 15:44:00
+PR-04972,skipped_level,missing level(s) [2] before L3,EMP-073,HR,Vendor 011,49272.61,2026-08-20 16:28:00
+PR-05047,skipped_level,missing level(s) [2] before L3,EMP-034,Manufacturing,Vendor 002,25550.64,2026-08-25 17:10:00
+PR-05134,skipped_level,missing level(s) [2] before L3,EMP-049,Operations,Vendor 012,28656.09,2026-08-31 08:07:00
+PR-05788,skipped_level,missing level(s) [2] before L4,EMP-014,Operations,Vendor 027,181166.76,2026-10-07 11:18:00
+PR-05858,skipped_level,missing level(s) [2] before L3,EMP-019,Logistics,Vendor 002,36788.66,2026-10-12 12:00:00
+PR-05966,skipped_level,missing level(s) [2] before L3,EMP-051,Finance,Vendor 006,91558.24,2026-10-16 16:26:00
+PR-06038,skipped_level,missing level(s) [2] before L3,EMP-021,Operations,Vendor 014,37822.98,2026-10-22 11:49:00

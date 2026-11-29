@@ -1,4 +1,3 @@
-
 # Approval Intelligence Platform
 
 Detecting suspicious patterns in procurement approval workflows: split purchases,
@@ -28,6 +27,8 @@ requests that skip a required approval level.
    the cleaned data.
 4. **Evaluation** (`src/evaluate_detection.py`): scores the detectors against the planted
    answer key.
+5. **Power BI dashboard** (`dashboard/approval_dashboard.pbix`): two pages, built from
+   tables exported by `src/build_dashboard_data.py`.
 
 ## Results on the synthetic data
 
@@ -39,6 +40,11 @@ requests that skip a required approval level.
 The planted bottleneck approver (`IT-L2-01`, median wait about 3.8x its level peers) was
 the only approver flagged.
 
+## Dashboard
+
+![Overview page](docs/dashboard_overview.png)
+![Anomalies page](docs/dashboard_anomalies.png)
+
 ## How to run
 
 ```powershell
@@ -49,7 +55,11 @@ python src/generate_data.py
 python src/clean_validate.py
 python src/detect_anomalies.py
 python src/evaluate_detection.py
+python src/build_dashboard_data.py
 ```
+
+Open `dashboard/approval_dashboard.pbix` in Power BI Desktop (Windows). If it asks for the
+data location, point it at the CSVs in `data/dashboard/`.
 
 ## Limitations
 
@@ -59,9 +69,11 @@ python src/evaluate_detection.py
 - The detectors are written by the same person as the generator, so they are tuned to
   patterns I already knew about.
 - DoA thresholds and approval times are assumed, not taken from a real policy.
+- The monthly request count drops in the final month because the generator creates no
+  requests in the last week of the period. That is an artifact of the synthetic data, not
+  a real trend.
 
 ## In progress / next steps
 
-- Power BI dashboard (approval trends, cycle times, flagged anomalies)
 - FastAPI backend with a constrained natural-language question layer
 - Later ideas: RAG over a DoA policy document, an MCP server, Azure deployment

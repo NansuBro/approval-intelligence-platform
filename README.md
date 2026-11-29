@@ -45,6 +45,20 @@ the only approver flagged.
 ![Overview page](docs/dashboard_overview.png)
 ![Anomalies page](docs/dashboard_anomalies.png)
 
+## API
+
+A FastAPI backend (`src/api.py`) exposes the data through a constrained query layer.
+
+- `POST /query` runs a structured query (metric, group-by, filters) against a whitelist
+  of allowed fields. It is tested (`python -m pytest -q`) and works without any LLM.
+- `POST /ask` is designed to take a plain-English question, have an LLM translate it into
+  the same structured query, validate it, run it with pandas, and phrase the result. The
+  model never writes code or SQL, and unknown fields are rejected. The code is written,
+  but **it has not yet been verified end to end** because I do not have a working LLM API
+  key. It needs one in `.env` (see `.env.example`).
+
+Run it with `python -m uvicorn --app-dir src api:app --reload` and open `/docs`.
+
 ## How to run
 
 ```powershell
@@ -73,7 +87,9 @@ data location, point it at the CSVs in `data/dashboard/`.
   requests in the last week of the period. That is an artifact of the synthetic data, not
   a real trend.
 
-## In progress / next steps
 
-- FastAPI backend with a constrained natural-language question layer
+## Next steps
+
+- Verify `/ask` end to end with a paid LLM API key
+- Weekly auto-written insight summary
 - Later ideas: RAG over a DoA policy document, an MCP server, Azure deployment

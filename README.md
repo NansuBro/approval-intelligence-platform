@@ -50,12 +50,14 @@ the only approver flagged.
 A FastAPI backend (`src/api.py`) exposes the data through a constrained query layer.
 
 - `POST /query` runs a structured query (metric, group-by, filters) against a whitelist
-  of allowed fields. It is tested (`python -m pytest -q`) and works without any LLM.
-- `POST /ask` is designed to take a plain-English question, have an LLM translate it into
-  the same structured query, validate it, run it with pandas, and phrase the result. The
-  model never writes code or SQL, and unknown fields are rejected. The code is written,
-  but **it has not yet been verified end to end** because I do not have a working LLM API
-  key. It needs one in `.env` (see `.env.example`).
+  of allowed fields. It works without any LLM and is covered by unit tests
+  (`python -m pytest -q`).
+- `POST /ask` takes a plain-English question, has an LLM translate it into the same
+  structured query, validates it against the whitelist, runs it with pandas, and phrases
+  the result using only the returned numbers. The model never writes code or SQL, and
+  unknown fields are rejected. Verified by hand through `/docs` with Groq
+  (`openai/gpt-oss-20b`). The client speaks the OpenAI chat format, so other providers
+  work by changing three values in `.env` (see `.env.example`).
 
 Run it with `python -m uvicorn --app-dir src api:app --reload` and open `/docs`.
 
@@ -88,8 +90,12 @@ data location, point it at the CSVs in `data/dashboard/`.
   a real trend.
 
 
-## Next steps
+## Roadmap
 
-- Verify `/ask` end to end with a paid LLM API key
-- Weekly auto-written insight summary
-- Later ideas: RAG over a DoA policy document, an MCP server, Azure deployment
+Planned, not yet built:
+
+- [ ] Weekly auto-written insight summary
+- [ ] GitHub Actions CI that runs the tests on every push
+- [ ] RAG over a (synthetic) DoA policy document
+- [ ] MCP server exposing the safe query tool
+- [ ] Azure deployment with Terraform

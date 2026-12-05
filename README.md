@@ -30,6 +30,13 @@ requests that skip a required approval level.
 5. **Power BI dashboard** (`dashboard/approval_dashboard.pbix`): two pages, built from
    tables exported by `src/build_dashboard_data.py`.
 
+   6. **Policy Q&A (RAG)** (`src/policy_search.py`, `src/policy_answer.py`): a synthetic DoA
+   policy document is split into one chunk per clause and searched with BM25 keyword
+   ranking. `POST /policy` retrieves the top 5 clauses, asks the LLM to answer only from
+   them with clause citations, and rejects any citation that was not actually retrieved.
+   If nothing is retrieved, the model is never called and the API says the policy does not
+   cover the question.
+
 ## Results on the synthetic data
 
 | Anomaly | Planted | Flagged | Precision | Recall |
@@ -61,6 +68,22 @@ A FastAPI backend (`src/api.py`) exposes the data through a constrained query la
 
 Run it with `python -m uvicorn --app-dir src api:app --reload` and open `/docs`.
 
+## Policy Q&A (RAG)
+
+`POST /policy` answers questions about a synthetic DoA policy (`data/policy/doa_policy.md`).
+
+Example question: "What happens if someone splits a purchase to avoid a limit?"
+The answer cites clauses 5.1 and 5.3, and the response includes the cited clause text so
+the answer can be checked.
+
+How it works: retrieve the top 5 clauses (BM25), give only those to the LLM, require
+clause citations, verify each citation was retrieved, and skip the model entirely when
+nothing matches.
+
+Status: tried by hand through `/docs` on a handful of questions (answerable, unanswerable
+and an instruction-injection attempt). Unit tests cover retrieval and the citation checks,
+using a fake LLM so they need no API key. There is no systematic accuracy evaluation yet.
+
 ## How to run
 
 ```powershell
@@ -89,6 +112,13 @@ data location, point it at the CSVs in `data/dashboard/`.
   requests in the last week of the period. That is an artifact of the synthetic data, not
   a real trend.
 
+  - Policy retrieval is keyword-based (BM25), so it cannot match synonyms, and the best
+  clause is not always ranked first. For some questions a relevant clause (for example the
+  72-hour rule for split purchases) can fall outside the retrieved set. Embeddings are a
+  planned improvement.
+- The policy document is synthetic and was written by the same person who wrote the
+  detectors, so the two agree by construction.
+
 
 ## Roadmap
 
@@ -96,6 +126,6 @@ Planned, not yet built:
 
 - [ ] Weekly auto-written insight summary
 - [ ] GitHub Actions CI that runs the tests on every push
-- [ ] RAG over a (synthetic) DoA policy document
+- [X] RAG over a (synthetic) DoA policy document
 - [ ] MCP server exposing the safe query tool
 - [ ] Azure deployment with Terraform

@@ -3,6 +3,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 import ask
+import policy_answer
 from llm_client import LLMError
 from query_engine import QuerySpec, load_tables, run_query
 
@@ -47,3 +48,13 @@ def ask_question(body: Question):
         answer = None  # the data result is still returned
     return {"question": body.question, "answer": answer,
             "query": spec.model_dump(), "result": result}
+
+
+@app.post("/policy")
+def policy(body: Question):
+    """Answer a question about the DoA policy, using only retrieved clauses."""
+    try:
+        return {"question": body.question,
+                **policy_answer.answer_policy_question(body.question)}
+    except LLMError as e:
+        raise HTTPException(502, str(e))

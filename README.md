@@ -37,6 +37,11 @@ requests that skip a required approval level.
    If nothing is retrieved, the model is never called and the API says the policy does not
    cover the question.
 
+   7. **Weekly summary** (`src/weekly_summary.py`): computes a week's key figures with pandas
+   and has the LLM write a short summary from them, with the source figures printed under
+   it. Falls back to a plain template if the LLM is unavailable. Run on demand:
+   `python src/weekly_summary.py`. Sample output is in `reports/`.
+
 ## Results on the synthetic data
 
 | Anomaly | Planted | Flagged | Precision | Recall |
@@ -137,7 +142,7 @@ To view the dashboard, open `dashboard/approval_dashboard.pbix` in Power BI Desk
 
 Planned, not yet built:
 
-- [ ] Weekly auto-written insight summary
+- [x] Weekly insight summary (run on demand, not scheduled)
 - [ ] GitHub Actions CI that runs the tests on every push
 - [X] RAG over a (synthetic) DoA policy document
 - [ ] MCP server exposing the safe query tool

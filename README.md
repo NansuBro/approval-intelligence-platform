@@ -86,19 +86,32 @@ using a fake LLM so they need no API key. There is no systematic accuracy evalua
 
 ## How to run
 
+## How to run
+
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-python src/generate_data.py
-python src/clean_validate.py
-python src/detect_anomalies.py
-python src/evaluate_detection.py
-python src/build_dashboard_data.py
+python src/run_pipeline.py
 ```
 
-Open `dashboard/approval_dashboard.pbix` in Power BI Desktop (Windows). If it asks for the
-data location, point it at the CSVs in `data/dashboard/`.
+`run_pipeline.py` runs these steps in order and stops at the first failure:
+`generate_data.py`, `clean_validate.py`, `detect_anomalies.py`, `evaluate_detection.py`,
+`build_dashboard_data.py`. Each script can also be run on its own.
+
+To use the API's question features, copy `.env.example` to `.env` and add your LLM API
+key, then start the server and open the interactive docs page:
+
+```powershell
+python -m uvicorn --app-dir src api:app --reload
+```
+
+Then visit `http://127.0.0.1:8000/docs`. The `/query` endpoint works without a key.
+
+Run the tests with `python -m pytest -q`.
+
+To view the dashboard, open `dashboard/approval_dashboard.pbix` in Power BI Desktop
+(Windows). If it asks for the data location, point it at the CSVs in `data/dashboard/`.
 
 ## Limitations
 

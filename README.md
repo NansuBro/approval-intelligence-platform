@@ -1,5 +1,7 @@
 # Approval Intelligence Platform
 
+![tests](https://github.com/NansuBro/approval-intelligence-platform/actions/workflows/tests.yml/badge.svg)
+
 Detecting suspicious patterns in procurement approval workflows: split purchases,
 bottleneck approvers, and skipped approval levels.
 
@@ -136,6 +138,10 @@ To view the dashboard, open `dashboard/approval_dashboard.pbix` in Power BI Desk
   planned improvement.
 - The policy document is synthetic and was written by the same person who wrote the
   detectors, so the two agree by construction.
+
+- The weekly summary describes small week-to-week changes as increases or decreases even
+  when they are within normal noise for about 120 requests a week. It narrates computed
+  figures and does not test whether a change is meaningful.
 
 
 ## Roadmap

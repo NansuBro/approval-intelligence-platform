@@ -44,6 +44,11 @@ requests that skip a required approval level.
    it. Falls back to a plain template if the LLM is unavailable. Run on demand:
    `python src/weekly_summary.py`. Sample output is in `reports/`.
 
+8. **MCP server** (`src/mcp_server.py`): exposes three read-only tools over stdio so MCP
+   clients can use the same whitelisted query engine and policy search: `list_metrics`,
+   `query_approvals` and `search_policy`. Bad input returns an error message, and the
+   server needs no LLM key.
+
 ## Results on the synthetic data
 
 | Anomaly | Planted | Flagged | Precision | Recall |
@@ -90,8 +95,6 @@ nothing matches.
 Status: tried by hand through `/docs` on a handful of questions (answerable, unanswerable
 and an instruction-injection attempt). Unit tests cover retrieval and the citation checks,
 using a fake LLM so they need no API key. There is no systematic accuracy evaluation yet.
-
-## How to run
 
 ## How to run
 

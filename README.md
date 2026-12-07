@@ -149,7 +149,7 @@ To view the dashboard, open `dashboard/approval_dashboard.pbix` in Power BI Desk
 Planned, not yet built:
 
 - [x] Weekly insight summary (run on demand, not scheduled)
-- [ ] GitHub Actions CI that runs the tests on every push
+- [X] GitHub Actions CI that runs the tests on every push
 - [X] RAG over a (synthetic) DoA policy document
 - [ ] MCP server exposing the safe query tool
 - [ ] Azure deployment with Terraform
